@@ -372,17 +372,17 @@ The frontend production build generated HTML (1.26 kB), CSS (34.66 kB) and JavaS
 ## Screenshots and demonstration
 
 
-| Screen | Screenshot to add |
+| Screen | Screenshots |
 | --- | --- |
-| Login |[Login Page](docs/screenshots/login.png) |
-| Registration | [Registration Page](docs/screenshots/register.png) |
-| Dashboard | [Dashboard](docs/screenshots/dashboard.png) |
-| Tasks | [Task Management](docs/screenshots/tasks.png) |
-| Create/edit task | [Create Task](docs/screenshots/create-task.png) |
-| Settings | [Settings Page](docs/screenshots/settings.png) |
-| Backend test output | [Backend Testing](docs/screenshots/backend-tests.png) |
-| Frontend test output |[Frontend Testing](docs/screenshots/frontend-tests.png) |
-| Production build |[Production Build](docs/screenshots/build.png) |
+| Login |![Login Page](docs/screenshots/login.png) |
+| Registration | ![Registration Page](docs/screenshots/register.png) |
+| Dashboard | ![Dashboard](docs/screenshots/dashboard.png) |
+| Tasks | ![Task Management](docs/screenshots/tasks.png) |
+| Create/edit task | ![Create Task](docs/screenshots/create-task.png) |
+| Settings | ![Settings Page](docs/screenshots/settings.png) |
+| Backend test output | ![Backend Testing](docs/screenshots/backend-tests.png) |
+| Frontend test output |![Frontend Testing](docs/screenshots/frontend-tests.png) |
+| Production build |![Production Build](docs/screenshots/build.png) |
 
 <!--
 ![Dashboard](docs/screenshots/dashboard.png)
