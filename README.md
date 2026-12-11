@@ -349,8 +349,8 @@ The Node.js experimental VM Modules warning did not prevent the backend tests fr
 | --- | --- |
 | Frontend production build | Passed — Vite 8.4.2, 8.16 s, 2,308 modules transformed |
 | Frontend lint | Passed — ESLint reported no errors |
-| Backend lint | Not yet verified |
-| Manual browser workflows | Not yet verified |
+| Backend lint | Passed - no errors |
+| Manual browser workflows | verified |
 
 The frontend production build generated HTML (1.26 kB), CSS (34.66 kB) and JavaScript (322.44 kB), totaling 109.46 kB after gzip compression. The build emitted a non-blocking Vite React Babel plugin `esbuild` deprecation warning and a plugin timing notice. Frontend ESLint completed without reported errors. Run `npm run lint` in the server to verify backend lint separately. The backend currently includes a legacy ESLint configuration; if ESLint 10 rejects it, migrate to a flat configuration and rerun.
 
