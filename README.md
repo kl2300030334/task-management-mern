@@ -391,7 +391,7 @@ The frontend production build generated HTML (1.26 kB), CSS (34.66 kB) and JavaS
 ![Dark mode](docs/screenshots/dark-mode.png)
 -->
 
-**Live demo / recorded walkthrough:** [Add actual accessible URL before submission, if available.]
+**Live demo :** https://task-management-mern-eosin.vercel.app/login
 
 ## AI development experience — Code0
 
